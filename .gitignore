@@ -1,0 +1,4 @@
+build/
+esp/
+mainSDL
+managed_components/
