@@ -24,7 +24,7 @@ protected:
     float velocity = 1.0f;
 
     Audio()
-        : clock(sampleRate, channels)
+        : clock(sampleRate)
         , seq(lookupTable, [&](auto& step) { noteOn(step.note, step.velocity); }, [&](auto& step) { noteOff(step.note); })
         , fx1(sampleRate, &lookupTable)
         , fx2(sampleRate, &lookupTable)
